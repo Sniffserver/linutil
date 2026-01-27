@@ -456,7 +456,7 @@ checksum = "b5aba8db14291edd000dfcc4d620c7ebfb122c613afb886ca8803fa4e128a20a"
 
 [[package]]
 name = "linutil_core"
-version = "25.8.11"
+version = "25.8.12"
 dependencies = [
  "ego-tree",
  "include_dir",
@@ -468,7 +468,7 @@ dependencies = [
 
 [[package]]
 name = "linutil_tui"
-version = "25.8.11"
+version = "25.8.12"
 dependencies = [
  "clap",
  "linutil_core",
@@ -586,9 +586,9 @@ dependencies = [
 
 [[package]]
 name = "oneshot"
-version = "0.1.8"
+version = "0.1.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e296cf87e61c9cfc1a61c3c63a0f7f286ed4554e0e22be84e8a38e1d264a2a29"
+checksum = "3ce66197e99546da6c6d991285f605192e794ceae69686c17163844a7bf8fcc2"
 
 [[package]]
 name = "parking_lot"
@@ -1356,7 +1356,7 @@ checksum = "d135d17ab770252ad95e9a872d365cf3090e3be864a34ab46f48555993efc904"
 
 [[package]]
 name = "xtask"
-version = "25.8.11"
+version = "25.8.12"
 dependencies = [
  "linutil_core",
 ]
